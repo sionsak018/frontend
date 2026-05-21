@@ -1,6 +1,6 @@
 <div align="center">
 
-# LUXE E-Commerce
+# E-Commerce
 
 Modern Full Stack E-Commerce Platform
 
