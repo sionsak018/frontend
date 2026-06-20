@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # =========================
 # macOS / Windows
 # =========================
@@ -9,12 +10,18 @@ Thumbs.db
 # =========================
 *.log
 logs
+=======
+# Logs
+logs
+*.log
+>>>>>>> ec4a834 (first commit)
 npm-debug.log*
 yarn-debug.log*
 yarn-error.log*
 pnpm-debug.log*
 lerna-debug.log*
 
+<<<<<<< HEAD
 # =========================
 # Laravel Backend
 # =========================
@@ -69,8 +76,24 @@ frontend/.vscode/*
 !frontend/.vscode/extensions.json
 
 # Visual Studio
+=======
+node_modules
+dist
+dist-ssr
+*.local
+
+# Editor directories and files
+.vscode/*
+!.vscode/extensions.json
+.idea
+.DS_Store
+>>>>>>> ec4a834 (first commit)
 *.suo
 *.ntvs*
 *.njsproj
 *.sln
+<<<<<<< HEAD
 *.sw?
+=======
+*.sw?
+>>>>>>> ec4a834 (first commit)
